@@ -47,6 +47,12 @@
   <a href="#-documentation"><b>Docs</b></a>
 </p>
 
+https://github.com/user-attachments/assets/255f25d3-f859-4774-98ab-5f42e7913bb7
+
+<p align="center">
+  <sub><i>▶ <b>Trailer</b> (1 min 36 s): our real test run with the drone and the robot, then the team simulator. The player starts muted, so <b>turn the sound on</b> 🔊.</i></sub>
+</p>
+
 <p align="center">
   <img src="docs/images/demo.gif" alt="The robot drives to its goal, looks around, spots the green block, approaches it, holds 3 seconds and marks the survivor secured" width="860">
   <br>
